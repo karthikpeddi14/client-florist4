@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  color: #001f3f;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+header {
+  background-color: #001f3f;
+  color: white;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 15px;
+  background-color: #f0f8ff;
+}
+
+.hero img {
+  max-width: 50%;
+  border-radius: 8px;
+}
+
+.hero-text h2 {
+  margin: 0 0 10px;
+  font-size: 36px;
+}
+
+.services {
+  padding: 20px 15px;
+  background-color: #e6f0ff;
+}
+
+.service-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.contact {
+  padding: 20px 15px;
+  background-color: #001f3f;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background-color: #001f3f;
+  color: white;
+}
